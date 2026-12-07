@@ -1,6 +1,6 @@
 # Data Structures Lab Programs
 
-**Student:** Niharika Medikeri
+**Name:** Niharika Medikeri
 
 **USN:** 1WN25CS149
 
