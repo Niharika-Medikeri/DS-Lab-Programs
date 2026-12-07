@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1790568630 source:c:\users\admin\documents\1wn25cs149\lab_2\stack.c
+	<stdlib.h>
+
+1790568608 source:c:\users\admin\documents\1wn25cs149\lab_2\struc.c
+	<stdio.h>
+	<stdlib.h>
+

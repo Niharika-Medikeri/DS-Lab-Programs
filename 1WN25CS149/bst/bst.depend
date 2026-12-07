@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1795405216 source:c:\users\admin\documents\1wn25cs149\bst\binaryst.c
+
+1795405263 source:c:\users\admin\documents\1wn25cs149\bst\main.c
+	<stdio.h>
+	<stdlib.h>
+
